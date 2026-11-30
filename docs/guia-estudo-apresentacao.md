@@ -1,6 +1,6 @@
 # Guia de estudo — notebook, modelo e aplicação
 
-Este guia acompanha a versão do [notebook](../api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb) e a aplicação existentes no projeto. É material de apoio: o roteiro curto para a entrega está em [roteiro-video.md](roteiro-video.md).
+Este guia acompanha a versão do [notebook](../api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb) e a aplicação existentes no projeto. É material de apoio: o roteiro curto do vídeo está em [roteiro-video.md](roteiro-video.md).
 
 ## 1. O objetivo do MVP
 
