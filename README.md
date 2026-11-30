@@ -51,7 +51,7 @@ flowchart TB
     end
     Negocio --> Dados --> IA --> Prod
 ```
-
+ ## Arquitetura-mvp
 
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
