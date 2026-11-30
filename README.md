@@ -8,6 +8,50 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 "_O ML é um subconjunto da ciência da computação, ciência de dados e inteligência artificial (IA) que permite que os sistemas aprendam e melhorem com os dados sem intervenções adicionais de programação_." (https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
 
+# O Projeto 
+
+## Este quadro segue exatamente o modelo oficial de Louis Dorard apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
+
+## Bloco do ML Canvas	Especificação do Projeto (CardioCare AI — Predição Cardíaca)
+1. Proposta de Valor	Fornecer uma ferramenta web rápida, acessível e preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.
+2. Fonte de Dados	Base pública validada Heart Failure Prediction Dataset (UCI / Kaggle), contendo 918 registros históricos de pacientes e 11 indicadores clínicos reais, hospedada via URL pública no GitHub.
+3. Tarefa de ML	Aprendizado Supervisionado — Classificação Binária:
+• Entrada (X): 11 atributos clínicos do paciente.
+• Saída (Y): Classe 0 (Baixo Risco / Normal) ou Classe 1 (Alto Risco / Alerta).
+4. Atributos (Features)	Age (Idade), Sex (Sexo), ChestPainType (Dor no Peito), RestingBP (Pressão Arterial em Repouso), Cholesterol (Colesterol), FastingBS (Glicemia em Jejum), RestingECG (ECG), MaxHR (Freq. Cardíaca Máx.), ExerciseAngina (Angina), Oldpeak e ST_Slope.
+5. Criação de Modelos	Treinamento off-line no Google Colab (Scikit-Learn) comparando KNN, Árvore de Decisão (CART), Naive Bayes, SVM e Random Forest com StandardScaler, MinMaxScaler e otimização via GridSearchCV.
+6. Avaliação Off-line	Validação cruzada estratificada (10-fold StratifiedKFold) nos 80% de treino e teste final nos 20% reservados (Holdout). Critério de aprovação automatizado via Pytest exigindo acurácia ≥ 80%.
+7. Execução das Predições	Modelo campeão serializado (.pkl) embarcado em uma API REST (Flask) rodando em porta isolada, consumida sob demanda pelo formulário do Front-end (HTML/CSS/JS Vanilla).
+8. Decisões e Ação	Ao receber o alerta de Alto Risco (1), o usuário ou profissional de triagem recebe a recomendação imediata de buscar avaliação cardiológica especializada e exames aprofundados.
+9. Monitoramento	Verificação contínua da integridade da API e dos limiares de acurácia através da suíte de testes automatizados (test_modelos.py e test_api.py) integrada ao repositório.
+
+
+2. Diagrama Visual do Fluxo do Canvas (Mermaid)
+
+
+```Mermaid
+flowchart TB
+    subgraph Negocio ["🎯 Visão de Negócio & Valor"]
+        V["<b>Proposta de Valor:</b><br/>Triagem preventiva rápida de risco cardíaco"]
+        D["<b>Decisão:</b><br/>Classificar paciente em Baixo Risco (0) ou Alerta (1)"]
+    end
+
+    subgraph Dados ["🗄️ Dados & Engenharia"]
+        F["<b>Fonte:</b> Heart Failure Dataset (918 registros)"]
+        A["<b>11 Features Clínicas:</b><br/>Idade, Pressão (RestingBP), Colesterol, ECG, etc."]
+    end
+
+    subgraph IA ["🧠 Modelagem & Qualidade (MLOps)"]
+        M["<b>Treinamento (Colab):</b><br/>KNN, CART, NB, SVM, RF + GridSearchCV"]
+        Q["<b>Validação (Pytest):</b><br/>Holdout 80/20 + Assert Acurácia >= 80%"]
+    end
+
+    subgraph Prod ["🚀 Operação Full Stack"]
+        P["<b>Execução em Tempo Real:</b><br/>Front-end (JS) ⇄ API Flask + Modelo (.pkl)"]
+    end
+    Negocio --> Dados --> IA --> Prod
+```
+
 
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
