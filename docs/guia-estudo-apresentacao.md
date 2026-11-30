@@ -14,13 +14,13 @@ O conjunto utilizado é o [Heart Failure Prediction Dataset](https://www.kaggle.
 
 As células de texto apresentam o problema, o conjunto de dados e a metodologia. Em seguida, as bibliotecas são importadas: `pandas` para dados, `matplotlib` para gráficos, Scikit-Learn para modelos e métricas, e `pickle` para exportar o modelo.
 
-**Relatório e documentação:** “O notebook é também o relatório do experimento: ele mostra não só o código, mas a justificativa de cada etapa.”
+**Relatório e documentação:** O notebook é também o relatório do experimento: ele mostra não só o código, mas a justificativa de cada etapa.
 
 ### Carga e análise exploratória
 
 O CSV é lido por uma URL pública do GitHub. As células `info`, `describe` e o gráfico da classe alvo ajudam a conhecer os tipos das colunas, estatísticas e proporção das classes.
 
-**Atenção:** existem 172 valores zero em `Cholesterol` e um em `RestingBP`,campos não preenchidos. Esses valores merecem investigação, mas não devemos afirmar sua origem sem confirmação na documentação da fonte. Em uma evolução, pode-se comparar uma estratégia de tratamento de valores ausentes dentro do pipeline, mantendo o CSV original.
+**Atenção:** existem 172 valores zero em `Cholesterol` e um em `RestingBP`, campos não preenchidos. Esses valores merecem investigação, mas não devemos afirmar sua origem sem confirmação na documentação da fonte. Em uma evolução, pode-se comparar uma estratégia de tratamento de valores ausentes dentro do pipeline, mantendo o CSV original.
 
 ### Codificação das categorias
 
