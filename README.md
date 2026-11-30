@@ -30,28 +30,33 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph Negocio ["🎯 Visão de Negócio & Valor"]
+        direction TB
         V["<b>Proposta de Valor:</b><br/>Triagem preventiva rápida de risco cardíaco"]
         D["<b>Decisão:</b><br/>Classificar paciente em Baixo Risco (0) ou Alerta (1)"]
     end
 
     subgraph Dados ["🗄️ Dados & Engenharia"]
+        direction TB
         F["<b>Fonte:</b> Heart Failure Dataset (918 registros)"]
         A["<b>11 Features Clínicas:</b><br/>Idade, Pressão (RestingBP), Colesterol, ECG, etc."]
     end
 
     subgraph IA ["🧠 Modelagem & Qualidade (MLOps)"]
+        direction TB
         M["<b>Treinamento (Colab):</b><br/>KNN, CART, NB, SVM, RF + GridSearchCV"]
         Q["<b>Validação (Pytest):</b><br/>Holdout 80/20 + Assert Acurácia >= 80%"]
     end
 
     subgraph Prod ["🚀 Operação Full Stack"]
+        direction TB
         P["<b>Execução em Tempo Real:</b><br/>Front-end (JS) ⇄ API Flask + Modelo (.pkl)"]
     end
 
     Negocio --> Dados --> IA --> Prod
 ```
+
 
  ## Arquitetura-mvp
 
