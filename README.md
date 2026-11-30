@@ -29,7 +29,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 2. Diagrama Visual do Fluxo do Canvas (Mermaid)
 
 
-```Mermaid
+```mermaid
 flowchart TB
     subgraph Negocio ["🎯 Visão de Negócio & Valor"]
         V["<b>Proposta de Valor:</b><br/>Triagem preventiva rápida de risco cardíaco"]
@@ -49,8 +49,10 @@ flowchart TB
     subgraph Prod ["🚀 Operação Full Stack"]
         P["<b>Execução em Tempo Real:</b><br/>Front-end (JS) ⇄ API Flask + Modelo (.pkl)"]
     end
+
     Negocio --> Dados --> IA --> Prod
 ```
+
  ## Arquitetura-mvp
 
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
