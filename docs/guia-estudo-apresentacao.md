@@ -1,6 +1,6 @@
 # Guia de estudo — notebook, modelo e aplicação
 
-Este guia acompanha a versão do [notebook](../api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb) e a aplicação existentes no projeto. É material de apoio: o roteiro curto do vídeo está em [roteiro-video.md](roteiro-video.md).
+Este guia acompanha a versão do [notebook](../api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb) e a aplicação existentes no projeto. É um material de apoio: o o vídeo está apresentado o projeto esta no dieretório do youtube:.
 
 ## 1. O objetivo do MVP
 
@@ -54,7 +54,7 @@ Nos artefatos atuais: KNN com padronização, sete vizinhos e distância Manhatt
 
 O notebook exporta o pipeline e dois arquivos: `X_test_cardiaco.csv`, com entradas codificadas, e `y_test_cardiaco.csv`, com as respostas. O teste automatizado compara as predições do modelo salvo com essas respostas. A partição de teste já foi usada na avaliação do experimento: testes repetidos nela **não substituem** uma avaliação independente.
 
-## 3. Por que o exemplo dos professores tem mais arquivos?
+## 3. O exemplo dos professores  e esse projeto-mvp?
 
 No exemplo de diabetes, há modelos individuais, um `MinMaxScaler` separado e um pipeline. A rota de predição carrega especificamente `rf_diabetes_pipeline.pkl`, o teste de modelos também carrega os modelos de regressão logística e KNN individualmente. Eles representam diferentes formas e experimentos de armazenamento, não uma exigência de usar todos os arquivos em cada predição.
 
