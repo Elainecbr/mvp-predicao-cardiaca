@@ -4,9 +4,9 @@ Este roteiro é uma proposta para ensaiar. A regra da disciplina é apresentar u
 
 ## Antes de gravar
 
-- Deixe o notebook já aberto no Colab e seus resultados visíveis. Não é necessário executar todo o treinamento durante a gravação.
-- Inicie a API e o front-end seguindo o [README](../README.md), com ou sem Docker. Confira previamente que o formulário consegue obter uma resposta.
-- Deixe abertas as abas do notebook, da aplicação e, se desejar, do terminal ou repositório. Use somente o botão de **exemplo fictício** para a demonstração.
+- Usando o notebook já aberto no Colab e os resultados visíveis. Não é necessário executar todo o treinamento durante a gravação.
+- Inicia a API e o front-end seguindo o [README](../README.md), com ou sem Docker. Confira previamente que o formulário consegue obter uma resposta.
+- Deixar abertas as abas do notebook, da aplicação e, se desejar, do terminal ou repositório. Use somente o botão de **exemplo fictício** para a demonstração.
 - Confira as métricas exibidas na versão final do notebook. Os números abaixo descrevem os artefatos presentes no projeto no momento da elaboração deste roteiro; se houver novo treinamento, atualize-os.
 - Ajuste o zoom para o texto ficar legível e grave um ensaio para confirmar que a narração e a demonstração cabem no tempo.
 
