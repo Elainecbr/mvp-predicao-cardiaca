@@ -71,7 +71,7 @@ O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Ca
 
 ## Estrutura do projeto - front-end e a API
 
-O projeto adota uma **arquitetura cliente-servidor desacoplada** organizada em **monorepo**. A aplicação possui um front-end estático (HTML/CSS/JS) que se comunica via HTTP/JSON com uma API REST em Python/Flask. A API incorpora diretamente o pipeline de Machine Learning (.pkl), previamente treinado em ambiente offline (notebook), para realizar inferências em tempo real no endpoint POST /predict.
+O projeto adota uma **arquitetura cliente-servidor desacoplada** organizada em **monorepo**.[^1]: veja aqui. A aplicação possui um front-end estático (HTML/CSS/JS) que se comunica via HTTP/JSON com uma API REST em Python/Flask. A API incorpora diretamente o pipeline de Machine Learning (.pkl), previamente treinado em ambiente offline (notebook), para realizar inferências em tempo real no endpoint POST /predict.
 
 O sistema pode ser executado diretamente em ambiente local por meio de um ambiente virtual Python (venv), sem dependências externas de infraestrutura. De forma opcional, o projeto também disponibiliza suporte à conteinerização independente com Docker e Docker Compose, utilizando Nginx para servir o front-end e um contêiner dedicado para a API.
 
