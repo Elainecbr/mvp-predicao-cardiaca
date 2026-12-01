@@ -125,7 +125,7 @@ Por exemplo, lojas virtuais podem analisar compras anteriores e outros sinais de
 
 **Aprendizado de máquina** (*machine learning*, ou ML) é  também uma área da computação em que algoritmos aprendem padrões a partir de dados, em vez de depender apenas de regras escritas manualmente. Neste projeto usamos **aprendizado supervisionado**: durante o treinamento, o algoritmo recebe exemplos com atributos de entrada (`X`) e uma classe conhecida (`y`).
 
-A tarefa é de **classificação**: a partir de 11 variáveis registradas na base, o modelo retorna uma das classes da coluna `HeartDisease`: `0` ou `1`. A classe é uma saída do experimento, não um diagnóstico médico nem uma previsão comprovada de risco futuro.
+A tarefa é de **classificação**: a partir de 11 variáveis registradas na base, o modelo retorna uma das classes da coluna `HeartDisease`: `0`(Normal) ou `1` (Doença Cardíaca). A classe é uma saída do experimento, não um diagnóstico médico nem uma previsão comprovada de risco futuro.
 
 ### Como o experimento foi realizado
 
