@@ -12,7 +12,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 ### Este quadro segue o modelo oficial de Louis Dorard apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
 
-## Bloco do ML Canvas	Especificação do Projeto (CardioCare AI — Predição Cardíaca)
+### Bloco do ML Canvas	Especificação do Projeto (CardioCare AI — Predição Cardíaca)
 1. Proposta de Valor	Fornecer uma ferramenta web rápida, acessível e preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.
 2. Fonte de Dados	Base pública validada Heart Failure Prediction Dataset (UCI / Kaggle), contendo 918 registros históricos de pacientes e 11 indicadores clínicos reais, hospedada via URL pública no GitHub.
 3. Tarefa de ML	Aprendizado Supervisionado — Classificação Binária:
@@ -71,7 +71,7 @@ O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Ca
 
 ## Estrutura do projeto - front-end e a API
 
-O projeto adota uma **arquitetura cliente-servidor desacoplada** organizada em **monorepo** [^1]. veja aqui. A aplicação possui um front-end estático (HTML/CSS/JS) que se comunica via HTTP/JSON com uma API REST em Python/Flask. A API incorpora diretamente o pipeline de Machine Learning (.pkl), previamente treinado em ambiente offline (notebook), para realizar inferências em tempo real no endpoint POST /predict.
+O projeto adota uma **arquitetura cliente-servidor desacoplada** organizada em **monorepo**^1. veja aqui. A aplicação possui um front-end estático (HTML/CSS/JS) que se comunica via HTTP/JSON com uma API REST em Python/Flask. A API incorpora diretamente o pipeline de Machine Learning (.pkl), previamente treinado em ambiente offline (notebook), para realizar inferências em tempo real no endpoint POST /predict.
 
 O sistema pode ser executado diretamente em ambiente local por meio de um ambiente virtual Python (venv), sem dependências externas de infraestrutura. De forma opcional, o projeto também disponibiliza suporte à conteinerização independente com Docker e Docker Compose, utilizando Nginx para servir o front-end e um contêiner dedicado para a API.
 
