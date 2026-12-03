@@ -144,7 +144,7 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
 
-Para estudar cada etapa com mais detalhes, consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md). O notebook pode ser aberto no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das permissões de compartilhamento configuradas no Google Drive.
+Para estudar cada etapa com mais detalhes, consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md). O notebook pode ser aberto no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das permissões de compartilhamento configuradas no Google Drive. Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/V_ASTmLZG04) 
 
 ## Executar localmente sem Docker
 
