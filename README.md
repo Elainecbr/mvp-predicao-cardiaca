@@ -11,7 +11,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 # O Projeto 
 
-### Este quadro segue o modelo oficial de Louis Dorard apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
+### Este quadro segue o [modelo oficial de Louis Dorard] (docs/Machine-Learning-Canvas.md)apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
 
 ### Bloco do ML Canvas	Especificação do Projeto (CardioCare AI — Predição Cardíaca)
 1. Proposta de Valor	Fornecer uma ferramenta web rápida, acessível e preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.
