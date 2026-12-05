@@ -1,4 +1,4 @@
-# Academic MVP: heart disease classification with Machine Learning - ML [Português](README.md)
+# Academic MVP: heart disease classification with Machine Learning - ML [Português](../README.md)
 ## Postgraduate Program in Software Engineering — PUC-Rio - course: Intelligent Software Systems Engineering
 ### Student: Elaine das Chagas Bundscherer
 
