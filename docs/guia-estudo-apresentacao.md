@@ -40,13 +40,24 @@ O notebook compara KNN, árvore de classificação (CART), Naive Bayes, SVM e Ra
 
 `Pipeline` reúne as etapas: durante a validação cruzada, o escalonador é ajustado usando apenas a parte de treino de cada divisão. Isso evita um tipo importante de vazamento de dados. O gráfico boxplot ajuda a comparar os resultados entre as partições.
 
+#### O que são `StandardScaler` e `MinMaxScaler`?
+
+São duas técnicas usadas para colocar todas as variáveis clínicas na mesma escala numérica antes de treinar os algoritmos, evitando que variáveis com números maiores (como o colesterol) dominem o modelo apenas pelo tamanho do número:
+
+ * **Sem escala (dados originais):** Os valores entram no algoritmo exatamente como estão na tabela original.
+ 
+ * **`StandardScaler` (Padronização):** Transforma os dados de cada coluna para que tenham **média 0 e desvio padrão 1**. Ele centraliza os valores em torno da média (valores abaixo da média ficam negativos e acima ficam positivos), sendo menos sensível a valores extremos (*outliers*) do que o MinMaxScaler.
+  
+ * **`MinMaxScaler` (Normalização):** Redimensiona todos os valores de cada coluna para caberem exatamente dentro de um intervalo fixo, geralmente entre **0 e 1** (onde o menor valor da coluna vira 0 e o maior vira 1).
+
 ### Busca de hiperparâmetros
 
 `GridSearchCV` compara combinações para SVM, Random Forest e KNN usando os dados de treino e validação cruzada. O modelo escolhido é o melhor entre **esses três candidatos otimizados**, segundo acurácia média de validação cruzada, não significa que todas as combinações possíveis de todos os algoritmos foram examinadas.
 
+
  #### Resumo explicativo:
-> **Scalers** para colocar todas as variáveis na mesma régua de importância matemática; você usa **validação cruzada
-> ** O ajuste de hiperparâmetros** para combater **overfitting e underfitting**.
+> **Scalers** para colocar todas as variáveis na mesma régua de importância matemática, é usado a **validação cruzada
+> ** O ajuste de hiperparâmetros** é usado para evitar, ou para combater os **overfitting e underfitting**.
 > 
 > **Overfitting / Underfitting:** Estão ligados à **complexidade do modelo** e à sua capacidade de generalizar para pacientes novos:
 > * **Overfitting:** O modelo "decora" os dados de treino (inclusive ruídos) e erra em pacientes novos. *Exemplo:* Uma árvore de decisão muito profunda ou um KNN com $K = 1$.
