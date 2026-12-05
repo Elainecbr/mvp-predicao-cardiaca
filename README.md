@@ -183,7 +183,10 @@ Para executar os testes, com o ambiente virtual ativado:
 ```bash
 python -m pytest api/test_app.py -q
 ```
-
+----
+Para desativar o ambiente virtual, basta digitar deactivate diretamente no terminal. 
+Ao ativar o ambiente com source .venv-api/bin/activate, o script já carregou a função deactivate na memória do seu terminal atual. Então use deactivate, para desativar.
+----
 ## Executar com Docker (opcional)
 
 Instale e inicie o Docker Desktop com o plugin Docker Compose. Na raiz do projeto:
