@@ -135,7 +135,7 @@ In the current experiment, the model achieved approximately **88.04% accuracy** 
 
 <img width="1317" height="850" alt="Experiment chart" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
-For a detailed study of each step, see the [study and presentation guide](docs/guia-estudo-apresentacao.md) (Portuguese). The notebook can be opened in [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph),access depends on the Google Drive sharing permissions. MVP video: [presentation video](https://youtu.be/V_ASTmLZG04).
+For a detailed study of each step, see the [study and presentation guide](../docs/guia-estudo-apresentacao.md) (Portuguese). The notebook can be opened in [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph),access depends on the Google Drive sharing permissions. MVP video: [presentation video](https://youtu.be/V_ASTmLZG04).
 
 ## Run locally without Docker
 
