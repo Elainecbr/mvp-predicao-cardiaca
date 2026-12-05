@@ -7,7 +7,9 @@ Protótipo acadêmico para estudo, testes e experimentação com notebook de mac
 
 O conjunto de dados utilizado é limitado e não permite assegurar que os resultados se apliquem a outras populações ou regiões. Investigar diferenças demográficas e geográficas exigiria dados adequados e avaliações adicionais fora do escopo do MVP. Essas características não devem ser presumidas ou inventadas.
 
-"_O ML é um subconjunto da ciência da computação, ciência de dados e inteligência artificial (IA) que permite que os sistemas aprendam e melhorem com os dados sem intervenções adicionais de programação_." (https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
+"_O ML é um subconjunto da ciência da computação, ciência de dados e inteligência artificial (IA) que permite que os sistemas aprendam e melhorem com os dados sem intervenções adicionais de programação_.", [Cinco tipos de aprendizado de máquina para conhecer](https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
+
+
 
 # O Projeto 
 
