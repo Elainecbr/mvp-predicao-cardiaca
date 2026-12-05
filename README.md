@@ -185,7 +185,17 @@ Para executar os testes, com o ambiente virtual ativado:
 ```bash
 python -m pytest api/test_app.py -q
 ```
+### Sobre os testes automatizados
+
+Os testes deste projeto são automatizados pelo Pytest, mas **não são executados automaticamente ao iniciar a API, usar o formulário ou iniciar os contêineres**. Eles precisam ser executados separadamente, com o ambiente virtual ativado, a partir da pasta raiz do projeto:
+
+O Pytest encontra e executa os testes definidos em api/test_app.py. Eles verificam, entre outros pontos, a validação e a conversão dos dados, as respostas da API e o desempenho do modelo na partição de teste salva. Não é necessário iniciar os servidores para executá-los: os testes usam um cliente de teste do Flask.
+
+A execução separada permite verificar o projeto quando desejado, mas não representa monitoramento contínuo nem bloqueia automaticamente a implantação. Os resultados são verificações técnicas do protótipo e não comprovam validade clínica.
+
 ----
+
+
 Para desativar o ambiente virtual, basta digitar deactivate diretamente no terminal. 
 Ao ativar o ambiente com source .venv-api/bin/activate, o script já carregou a função deactivate na memória do seu terminal atual. Então use deactivate, para desativar.
 ----
