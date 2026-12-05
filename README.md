@@ -149,7 +149,7 @@ Para estudar cada etapa com mais detalhes, consulte o [guia de estudo e apresent
 
 ## Executar localmente sem Docker
 
-É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux; se usar outra versão compatível, substitua `python3.13`:
+É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux; se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária):
 
 ```bash
 git clone https://github.com/Elainecbr/mvp-predicao-cardiaca.git
@@ -160,11 +160,21 @@ python -m pip install -r api/requirements.txt
 python api/app.py
 ```
 
-Em outro terminal, na mesma pasta:
+<img width="797" height="58" alt="image" src="https://github.com/user-attachments/assets/5fb00718-4ce4-4358-886b-278b66dcc59f" />
+
+<img width="815" height="105" alt="image" src="https://github.com/user-attachments/assets/d102be61-e485-4c8f-b2e9-47368ad3cc3e" />
+
+
+
+## Em outro terminal (uma nova janela do terminal), na mesma pasta "mvp-predicao-cardiaca" ou faça
+cd mvp-predicao-cardiaca para estar nesta pagina:
+
 
 ```bash
 python3 -m http.server 8000 --directory front --bind 127.0.0.1
 ```
+<img width="804" height="58" alt="image" src="https://github.com/user-attachments/assets/e8d7ae70-7de2-44f0-b56b-4d2a4d8fc12b" />
+
 
 Abra <http://127.0.0.1:8000>. A API funciona em `http://127.0.0.1:5000`. Os serviços são para uso local e não possuem autenticação nem configuração de produção. Para parar cada servidor, pressione `Ctrl+C` no terminal correspondente.
 
