@@ -56,7 +56,7 @@ flowchart LR
 
 <img width="546" height="565" alt="MVP architecture" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
-The updated notebook is at [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). The model was serialized with scikit-learn 1.6.1,compatibility with other versions is not guaranteed.
+The updated notebook is at [Notebook-Colab: Predicao_Doenca_Cardiaca_A.ipynb](../api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). The model was serialized with scikit-learn 1.6.1,compatibility with other versions is not guaranteed.
 
 <img width="1010" height="454" alt="Project diagram" src="https://github.com/user-attachments/assets/2099b8c1-2206-4e8e-bd15-072e06aa70ec" />
 
