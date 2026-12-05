@@ -44,6 +44,16 @@ O notebook compara KNN, árvore de classificação (CART), Naive Bayes, SVM e Ra
 
 `GridSearchCV` compara combinações para SVM, Random Forest e KNN usando os dados de treino e validação cruzada. O modelo escolhido é o melhor entre **esses três candidatos otimizados**, segundo acurácia média de validação cruzada, não significa que todas as combinações possíveis de todos os algoritmos foram examinadas.
 
+ #### Resumo explicativo:
+> **Scalers** para colocar todas as variáveis na mesma régua de importância matemática; você usa **validação cruzada
+> ** O ajuste de hiperparâmetros** para combater **overfitting e underfitting**.
+> 
+> **Overfitting / Underfitting:** Estão ligados à **complexidade do modelo** e à sua capacidade de generalizar para pacientes novos:
+> * **Overfitting:** O modelo "decora" os dados de treino (inclusive ruídos) e erra em pacientes novos. *Exemplo:* Uma árvore de decisão muito profunda ou um KNN com $K = 1$.
+> * **Underfitting:** O modelo é simples demais e não aprende nem os padrões básicos do treino. *Exemplo:* Uma árvore muito rasa ou um SVM mal ajustado.
+
+
+
 ### Avaliação final
 
 O modelo selecionado faz predições sobre a partição reservada. A **acurácia** é a proporção de classificações corretas, o **recall da classe positiva** é a proporção de positivos identificados, o **F1** combina precisão e recall. A matriz de confusão ajuda a ver acertos e erros por classe.
