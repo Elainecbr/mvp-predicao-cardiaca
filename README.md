@@ -262,3 +262,11 @@ A aplicação não grava as entradas. Isso não garante conformidade com a LGPD:
 Os testes de desempenho usam a partição de teste salva no projeto; os limiares de 0,80 são verificações técnicas iniciais, não critérios de validade clínica. O pickle deve ser carregado apenas de fonte confiável: arquivos pickle podem executar código ao serem abertos.
 
 Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction). [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup; a imagem de fundo foi gerada por IA.
+
+Algumas fontes de informação usadas:
+[O que é treinamento de modelo?](https://www.ibm.com/br-pt/think/topics/model-training)
+[Cinco tipos de aprendizado de máquina para conhecer](https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
+grokking - Deep Learning - Andrew W. Trask - 2019 Ed. Manning Publications Co.
+Engenharia de Software para Ciência de Dados - Um guia de boas práticas com ênfase na construção de sistemas de Machine Learning em Python - CAPÍTULO 13 - ARQUITETURA DE SISTEMAS DE SOFTWARE INTELIGENTES - MARCOS KALINOWSKI, TATIANA ESCOVEDO HUGO VILLAMIZAR E HÉLIO LOPES
+
+
