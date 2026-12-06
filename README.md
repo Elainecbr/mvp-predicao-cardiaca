@@ -147,7 +147,12 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
 
-Para estudar cada etapa com mais detalhes, consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md). O notebook pode ser aberto no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das permissões de compartilhamento configuradas no Google Drive. Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0) 
+Para estudar cada etapa com mais detalhes- Os arquivos do projeto-mvp- conforme o requisitos:
+- consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md).
+- O notebook pode ser aberto no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das permissões de compartilhamento configuradas no Google Drive, durante o mvp está público.
+- [O modelo_cardiaco_pipeline.pkl — o pipeline campeão completo (scaler + classificador), serializado com pickle.](api/MachineLearning/pipelines)
+- [X_test_cardiaco.csv](api/MachineLearning/data/X_test_cardiaco.csv) e [y_test_cardiaco.csv](api/MachineLearning/data/y_test_cardiaco.csv) — o golden dataset (20% de teste), usado pelos testes automatizados com PyTest para garantir que o modelo implantado atenda aos requisitos mínimos de desempenho.
+- Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0),
 
 ## Executar localmente sem Docker
 
