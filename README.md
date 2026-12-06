@@ -148,8 +148,8 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 
 
 ## Os arquivos do projeto-mvp - conforme os requisitos - Para estudar cada etapa com mais detalhes :
-- O Arquivo para a carga e análise dos dados salvo aqui no Github: [heart.csv](heart.csv), a origem [(Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-
-  prediction).
+- O Arquivo para a carga e análise dos dados salvo aqui no Github: [heart.csv](heart.csv),
+  a origem [Kaggle](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction).
 - Este documento aqui no GitHub [README](README.md).
 - Consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md), para mais detalhes.
 - O notebook colab pode ser aberto ou baixado no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das
@@ -159,9 +159,10 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 - [X_test_cardiaco.csv](api/MachineLearning/data/X_test_cardiaco.csv) e [y_test_cardiaco.csv](api/MachineLearning/data/y_test_cardiaco.csv) — o golden dataset (20% de teste), usado pelos testes automatizados com PyTest para garantir que o modelo implantado atenda aos requisitos mínimos de desempenho.
 - Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0).
 
+
 ## Executar localmente sem Docker
 
-É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux; se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária):
+É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux; se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária, mas vale lembrar que "cd mvp-predicao-cardiaca" depende de onde o terminal foi aberto — e que a pasta extraída do ZIP pode ter outro nomepor exemplo "mvp-predicao-cardiaca-main"):
 
 ```bash
 git clone https://github.com/Elainecbr/mvp-predicao-cardiaca.git
@@ -175,7 +176,6 @@ python api/app.py
 <img width="797" height="58" alt="image" src="https://github.com/user-attachments/assets/5fb00718-4ce4-4358-886b-278b66dcc59f" />
 
 <img width="815" height="105" alt="image" src="https://github.com/user-attachments/assets/d102be61-e485-4c8f-b2e9-47368ad3cc3e" />
-
 
 
 ## Em outro terminal (uma nova janela do terminal), na mesma pasta "mvp-predicao-cardiaca" ou faça
@@ -262,7 +262,7 @@ flowchart LR
     end
 
     subgraph QA ["🛡️ Qualidade (CI/CD)"]
-        E["Testes Automatizados<br/>(Pytest + Assert Acurácia)"]
+        E["Testes<br/>(Pytest + Assert Acurácia)"]
     end
 
     A -- "1. Envia dados (JSON)" --> B
