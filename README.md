@@ -261,7 +261,7 @@ flowchart LR
         D["Modelo Treinado<br/>(Scikit-Learn)"]
     end
 
-    subgraph QA ["🛡️ Qualidade (CI/CD)"]
+    subgraph QA ["🛡️ Qualidade (testes)"]
         E["Testes<br/>(Pytest + Assert Acurácia)"]
     end
 
