@@ -123,7 +123,7 @@ The task is **classification**: using 11 variables recorded in the dataset, the 
 
 The notebook, inspired by course materials (*Implementation of Machine Learning Models — Professor Tatiana Escovedo*), documents each stage:
 
-1. **Loading and analyzing data:** reads [heart.csv](heart.csv) from a public URL and examines its columns, statistics and class distribution. The copy contains 918 records and 12 columns: 11 features and a target class.
+1. **Loading and analyzing data:** reads [heart.csv](../heart.csv) from a public URL and examines its columns, statistics and class distribution. The copy contains 918 records and 12 columns: 11 features and a target class.
 2. **Preparation:** converts text categories to numbers and splits the data into 80% for training and 20% for testing, approximately preserving class proportions (stratified holdout).
 3. **Comparison:** evaluates KNN, a classification tree, Naive Bayes, SVM and Random Forest using unscaled, standardized and normalized data. Stratified cross-validation divides the training data into ten folds to compare candidates.
 4. **Optimization:** uses `GridSearchCV` to try hyperparameters for KNN, SVM and Random Forest, selecting the one with the highest mean cross-validation accuracy among these three optimized candidates.
@@ -221,7 +221,7 @@ flowchart TD
 2. The API validates the fields, converts categories using the same mappings as the notebook and orders them as used during training.
 3. The saved pipeline applies the scaler and classifier and returns `{"prediction": 0}` or `{"prediction": 1}`.
 
-The route and Flask configuration are in [api/app.py](api/app.py), validation and mappings in [api/validacao.py](api/validacao.py), and model loading and execution in [api/predicao.py](api/predicao.py). The tests and their results are explained in [docs/resultados-testes.md](docs/resultados-testes.md) (Portuguese).
+The route and Flask configuration are in [api/app.py](../api/app.py), validation and mappings in [api/validacao.py](api/validacao.py), and model loading and execution in [api/predicao.py](api/predicao.py). The tests and their results are explained in [docs/resultados-testes.md](docs/resultados-testes.md) (Portuguese).
 
 ```mermaid
 flowchart LR
