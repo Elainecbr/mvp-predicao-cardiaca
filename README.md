@@ -278,7 +278,7 @@ A opção **Preencher exemplo fictício** preenche os 11 campos para demonstrar 
 
 <img width="518" height="806" alt="grafik" src="https://github.com/user-attachments/assets/cd78c40e-99d9-4265-8343-b7e008476345" />
 
-A aplicação não grava as entradas. Isso não garante conformidade com a LGPD: dados clínicos são sensíveis e seu tratamento real exige avaliação adequada de segurança, privacidade e base legal. Não utilize dados reais neste protótipo.
+A aplicação não grava as entradas. Isso não garante conformidade com a LGPD: dados clínicos são sensíveis e seu tratamento real exige avaliação adequada de segurança, privacidade e base legal. Não utilize dados reais neste protótipo. Não solicitar nome ou contato e não gravar as entradas na aplicação — reduz bastante a quantidade de informação tratada e é uma boa prática. A diferença é que isso, sozinho, não demonstra que os dados são anônimos em todas as situações nem que todas as obrigações legais foram atendidas.
 
 Os testes de desempenho usam a partição de teste salva no projeto; os limiares de 0,80 são verificações técnicas iniciais, não critérios de validade clínica. O pickle deve ser carregado apenas de fonte confiável: arquivos pickle podem executar código ao serem abertos.
 
