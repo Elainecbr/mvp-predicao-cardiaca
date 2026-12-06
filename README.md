@@ -16,7 +16,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 ### Este quadro segue o [modelo oficial de Louis Dorard](docs/Machine-Learning-Canvas.md) apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
 
 ### Bloco do ML Canvas	Especificação do Projeto (CardioCare AI — Predição Cardíaca)
-1. Proposta de Valor	Fornecer uma ferramenta web rápida, acessível e preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.
+1. Proposta de Valor- Proposta de Fornecer um Protótipo como ferramenta web rápida, acessível e que poderia servir como ferramenta preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.(O Protótipo Não é validado clinicamente e não deve ser usado para diagnóstico, decisões de saúde ou triagem real)
 2. Fonte de Dados	Base pública validada Heart Failure Prediction Dataset (UCI / Kaggle), contendo 918 registros históricos de pacientes e 11 indicadores clínicos reais, hospedada via URL pública no GitHub.
 3. Tarefa de ML	Aprendizado Supervisionado — Classificação Binária:
 • Entrada (X): 11 atributos clínicos do paciente.
