@@ -221,7 +221,7 @@ flowchart TD
 2. The API validates the fields, converts categories using the same mappings as the notebook and orders them as used during training.
 3. The saved pipeline applies the scaler and classifier and returns `{"prediction": 0}` or `{"prediction": 1}`.
 
-The route and Flask configuration are in [api/app.py](../api/app.py), validation and mappings in [api/validacao.py](../api/validacao.py), and model loading and execution in [api/predicao.py](../api/predicao.py). The tests and their results are explained in [resultados-testes.md](docs/resultados-testes.md) (Portuguese).
+The route and Flask configuration are in [api/app.py](../api/app.py), validation and mappings in [api/validacao.py](../api/validacao.py), and model loading and execution in [api/predicao.py](../api/predicao.py). The tests and their results are explained in [resultados-testes.md](resultados-testes.md) (Portuguese).
 
 ```mermaid
 flowchart LR
