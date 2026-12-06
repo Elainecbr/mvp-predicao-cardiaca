@@ -147,12 +147,14 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
 
-Para estudar cada etapa com mais detalhes- Os arquivos do projeto-mvp- conforme o requisitos:
+## Para estudar cada etapa com mais detalhes- Os arquivos do projeto-mvp- conforme os requisitos:
+- O Arquivo ara a carga e análise dos dados aqui no Github: lê [heart.csv](heart.csv), a origem (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction).
+- Este documento aqui no GitHub [README](README.md).
 - consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md).
 - O notebook pode ser aberto no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das permissões de compartilhamento configuradas no Google Drive, durante o mvp está público.
-- [O modelo_cardiaco_pipeline.pkl — o pipeline campeão completo (scaler + classificador), serializado com pickle.](api/MachineLearning/pipelines)
+- [O modelo_cardiaco_pipeline.pkl — o pipeline campeão completo (scaler + classificador), serializado com pickle.](api/MachineLearning/pipelines).
 - [X_test_cardiaco.csv](api/MachineLearning/data/X_test_cardiaco.csv) e [y_test_cardiaco.csv](api/MachineLearning/data/y_test_cardiaco.csv) — o golden dataset (20% de teste), usado pelos testes automatizados com PyTest para garantir que o modelo implantado atenda aos requisitos mínimos de desempenho.
-- Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0),
+- Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0).
 
 ## Executar localmente sem Docker
 
@@ -277,7 +279,7 @@ A aplicação não grava as entradas. Isso não garante conformidade com a LGPD:
 
 Os testes de desempenho usam a partição de teste salva no projeto; os limiares de 0,80 são verificações técnicas iniciais, não critérios de validade clínica. O pickle deve ser carregado apenas de fonte confiável: arquivos pickle podem executar código ao serem abertos.
 
-Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction). [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup; a imagem de fundo foi gerada por IA.
+Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)., [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup; a imagem de fundo foi gerada por IA.
 
 #### Algumas fontes de informação usadas:
 - [O que é treinamento de modelo?](https://www.ibm.com/br-pt/think/topics/model-training)
