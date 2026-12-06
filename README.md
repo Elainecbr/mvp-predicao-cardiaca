@@ -26,8 +26,8 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 6. Avaliação Off-line	Validação cruzada estratificada (10-fold StratifiedKFold) nos 80% de treino e teste final nos 20% reservados (Holdout). Critério de aprovação automatizado via Pytest exigindo acurácia ≥ 80%.
 7. Execução das Predições	Modelo campeão serializado (.pkl) embarcado em uma API REST (Flask) rodando em porta isolada, consumida sob demanda pelo formulário do Front-end (HTML/CSS/JS Vanilla).
 8. Decisões e Ação	Ao receber o alerta de Alto Risco (1), o usuário ou profissional de triagem recebe a recomendação imediata de buscar avaliação cardiológica especializada e exames aprofundados.
-9. Monitoramento	Verificação contínua da integridade da API e dos limiares de acurácia através da suíte de testes automatizados (test_modelos.py e test_api.py) integrada ao repositório.
-
+9. Testes e monitoramento: O arquivo `api/test_app.py` contém testes automatizados para a API e para o modelo. Quando executados manualmente
+com Pytest, eles verificam, entre outros aspectos, se a acurácia e o recall atingem os limites definidos. Não há monitoramento contínuo implementado neste MVP.
 
 2. Diagrama Visual do Fluxo do Canvas (Mermaid)
 
