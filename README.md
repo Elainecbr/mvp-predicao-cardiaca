@@ -66,7 +66,7 @@ flowchart LR
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
 
-O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). O modelo foi serializado com scikit-learn 1.6.1; outras versões não são garantidamente compatíveis.
+O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). O modelo foi serializado com scikit-learn 1.6.1, outras versões não são garantidamente compatíveis.
 
 <img width="1010" height="454" alt="grafik" src="https://github.com/user-attachments/assets/2099b8c1-2206-4e8e-bd15-072e06aa70ec" />
 
@@ -124,7 +124,7 @@ Essa árvore descreve os arquivos presentes na cópia local. Os ambientes virtua
 
 Em vez de seguir regras programadas para cada situação, o aprendizado de máquina (ML) usa algoritmos para identificar padrões em dados e, com base neles, fazer previsões ou recomendações. À medida que recebe novos dados, o modelo pode ser atualizado ou treinado novamente para melhorar suas estimativas — embora isso não aconteça automaticamente em todos os sistemas.
 
-Por exemplo, lojas virtuais podem analisar compras anteriores e outros sinais de interesse para recomendar produtos. Essas recomendações ajudam a personalizar a experiência, mas também podem influenciar o que o consumidor escolhe comprar. A qualidade das previsões depende dos dados e do modelo; dados incompletos ou enviesados podem levar a resultados inadequados.
+Por exemplo, lojas virtuais podem analisar compras anteriores e outros sinais de interesse para recomendar produtos. Essas recomendações ajudam a personalizar a experiência, mas também podem influenciar o que o consumidor escolhe comprar. A qualidade das previsões depende dos dados e do modelo, dados incompletos ou enviesados podem levar a resultados inadequados.
 
 **Aprendizado de máquina** (*machine learning*, ou ML) é  também uma área da computação em que algoritmos aprendem padrões a partir de dados, em vez de depender apenas de regras escritas manualmente. Neste projeto usamos **aprendizado supervisionado**: durante o treinamento, o algoritmo recebe exemplos com atributos de entrada (`X`) e uma classe conhecida (`y`).
 
@@ -138,11 +138,11 @@ O notebook, inspirado nos materiais da disciplina _(Implementação de Modelos d
 2. **Preparação:** converte categorias textuais para números e separa os dados em 80% para treino e 20% para teste, preservando aproximadamente a proporção das classes (*holdout* estratificado).
 3. **Comparação:** avalia KNN, árvore de classificação, Naive Bayes, SVM e Random Forest com dados sem escalonamento, padronizados e normalizados. A validação cruzada estratificada divide os dados de treino em dez partes para comparar os candidatos.
 4. **Otimização:** usa `GridSearchCV` para experimentar hiperparâmetros de KNN, SVM e Random Forest e seleciona, entre esses três candidatos otimizados, aquele com melhor acurácia média de validação cruzada.
-5. **Avaliação e exportação:** avalia o modelo selecionado na partição de teste reservada e salva o pipeline e os arquivos `X_test` e `y_test`. Os testes de desempenho usam esses arquivos; eles não são necessários para responder a uma requisição da aplicação.
+5. **Avaliação e exportação:** avalia o modelo selecionado na partição de teste reservada e salva o pipeline e os arquivos `X_test` e `y_test`. Os testes de desempenho usam esses arquivos, eles não são necessários para responder a uma requisição da aplicação.
 
-O pipeline escolhido nos arquivos atuais contém um **`StandardScaler` e um KNN** com sete vizinhos e distância Manhattan. O KNN compara um novo conjunto de atributos aos exemplos de treino próximos para produzir uma classe. A padronização ajustada faz parte do pipeline salvo; os **mapeamentos das categorias são feitos fora dele** e devem permanecer consistentes entre notebook e API.
+O pipeline escolhido nos arquivos atuais contém um **`StandardScaler` e um KNN** com sete vizinhos e distância Manhattan. O KNN compara um novo conjunto de atributos aos exemplos de treino próximos para produzir uma classe. A padronização ajustada faz parte do pipeline salvo, os **mapeamentos das categorias são feitos fora dele** e devem permanecer consistentes entre notebook e API.
 
-No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **91,18% de recall para a classe positiva** na partição de teste. Dos 102 casos positivos dessa amostra, 93 foram identificados e 9 não foram. Esses números descrevem apenas este experimento: não demonstram validade clínica, ausência de overfitting ou desempenho equivalente em outras populações. O conjunto contém valores zero em colesterol e pressão que merecem investigação; não se presume aqui como eles surgiram.
+No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **91,18% de recall para a classe positiva** na partição de teste. Dos 102 casos positivos dessa amostra, 93 foram identificados e 9 não foram. Esses números descrevem apenas este experimento: não demonstram validade clínica, ausência de overfitting ou desempenho equivalente em outras populações. O conjunto contém valores zero em colesterol e pressão que merecem investigação, não se presume aqui como eles surgiram.
 
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
@@ -152,7 +152,7 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
   a origem [Kaggle](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction).
 - Este documento aqui no GitHub [README](README.md).
 - Consulte o [guia de estudo e apresentação](docs/guia-estudo-apresentacao.md), para mais detalhes.
-- O notebook colab pode ser aberto ou baixado no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph); o acesso depende das
+- O notebook colab pode ser aberto ou baixado no [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph), o acesso depende das
   permissões de compartilhamento configuradas no Google Drive, durante o mvp está público. Existe um exemplar salvo aqui no GitHub, atualizado está em
   [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb)
 - [O modelo_cardiaco_pipeline.pkl — o pipeline campeão completo (scaler + classificador), serializado com pickle.](api/MachineLearning/pipelines).
@@ -162,7 +162,7 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 
 ## Executar localmente sem Docker
 
-É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux; se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária, mas vale lembrar que "cd mvp-predicao-cardiaca" depende de onde o terminal foi aberto — e que a pasta extraída do ZIP pode ter outro nomepor exemplo "mvp-predicao-cardiaca-main"):
+É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux, se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária, mas vale lembrar que "cd mvp-predicao-cardiaca" depende de onde o terminal foi aberto — e que a pasta extraída do ZIP pode ter outro nomepor exemplo "mvp-predicao-cardiaca-main"):
 
 ```bash
 git clone https://github.com/Elainecbr/mvp-predicao-cardiaca.git
@@ -218,13 +218,13 @@ Instale e inicie o Docker Desktop com o plugin Docker Compose. Na raiz do projet
 docker compose up --build
 ```
 
-O Compose cria dois contêineres independentes: a API Flask na porta 5000 e o front-end servido pelo Nginx na porta 8080. Abra <http://127.0.0.1:8080>; ambos os serviços ficam disponíveis somente no próprio computador. Pressione `Ctrl+C` para parar e, para remover os contêineres criados pelo Compose:
+O Compose cria dois contêineres independentes: a API Flask na porta 5000 e o front-end servido pelo Nginx na porta 8080. Abra <http://127.0.0.1:8080>,  ambos os serviços ficam disponíveis somente no próprio computador. Pressione `Ctrl+C` para parar e, para remover os contêineres criados pelo Compose:
 
 ```bash
 docker compose down
 ```
 
-A porta 5000 é usada pela API nas duas opções; a porta 8000 serve o front-end local e a 8080 serve o front-end no Docker. As portas correspondentes precisam estar livres. Não execute simultaneamente as duas APIs na porta 5000. O servidor Flask usado aqui é destinado à demonstração local, não à produção.
+A porta 5000 é usada pela API nas duas opções,  a porta 8000 serve o front-end local e a 8080 serve o front-end no Docker. As portas correspondentes precisam estar livres. Não execute simultaneamente as duas APIs na porta 5000. O servidor Flask usado aqui é destinado à demonstração local, não à produção.
 
 ## Fluxo da aplicação e da API
 
@@ -247,7 +247,7 @@ flowchart TD
 2. A API valida os campos, converte as categorias usando os mesmos mapeamentos do notebook e os coloca na ordem usada no treinamento.
 3. O pipeline salvo aplica a padronização e o classificador e retorna `{"prediction": 0}` ou `{"prediction": 1}`.
 
-A rota e a configuração Flask ficam em [api/app.py](api/app.py); a validação e os mapeamentos em [api/validacao.py](api/validacao.py); e a carga e execução do modelo em [api/predicao.py](api/predicao.py). Os testes e seus resultados estão explicados em [docs/resultados-testes.md](docs/resultados-testes.md).
+A rota e a configuração Flask ficam em [api/app.py](api/app.py),  a validação e os mapeamentos em [api/validacao.py](api/validacao.py),  e a carga e execução do modelo em [api/predicao.py](api/predicao.py). Os testes e seus resultados estão explicados em [docs/resultados-testes.md](docs/resultados-testes.md).
 
 ```mermaid
 flowchart LR
@@ -272,7 +272,7 @@ flowchart LR
     B -- "5. Exibe resultado na tela" --> A
     E -. "Valida API e Modelo" .-> Server
 ```
-A opção **Preencher exemplo fictício** preenche os 11 campos para demonstrar a aplicação sem usar dados pessoais; ela não modifica o dataset nem treina o modelo. Os limites exibidos junto aos campos são validações técnicas do protótipo, não valores clínicos de referência.
+A opção **Preencher exemplo fictício** preenche os 11 campos para demonstrar a aplicação sem usar dados pessoais,  ela não modifica o dataset nem treina o modelo. Os limites exibidos junto aos campos são validações técnicas do protótipo, não valores clínicos de referência.
 
 # Front-End
 
@@ -280,9 +280,9 @@ A opção **Preencher exemplo fictício** preenche os 11 campos para demonstrar 
 
 A aplicação não grava as entradas. Isso não garante conformidade com a LGPD: dados clínicos são sensíveis e seu tratamento real exige avaliação adequada de segurança, privacidade e base legal. Não utilize dados reais neste protótipo. Não solicitar nome ou contato e não gravar as entradas na aplicação — reduz bastante a quantidade de informação tratada e é uma boa prática. A diferença é que isso, sozinho, não demonstra que os dados são anônimos em todas as situações nem que todas as obrigações legais foram atendidas.
 
-Os testes de desempenho usam a partição de teste salva no projeto; os limiares de 0,80 são verificações técnicas iniciais, não critérios de validade clínica. O pickle deve ser carregado apenas de fonte confiável: arquivos pickle podem executar código ao serem abertos.
+Os testes de desempenho usam a partição de teste salva no projeto,  os limiares de 0,80 são verificações técnicas iniciais, não critérios de validade clínica. O pickle deve ser carregado apenas de fonte confiável: arquivos pickle podem executar código ao serem abertos.
 
-Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)., [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup; a imagem de fundo foi gerada por IA.
+Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)., [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup,  a imagem de fundo foi gerada por IA.
 
 #### Algumas fontes de informação usadas:
 - [O que é treinamento de modelo?](https://www.ibm.com/br-pt/think/topics/model-training)
