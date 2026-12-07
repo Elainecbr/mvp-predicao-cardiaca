@@ -144,9 +144,11 @@ mvp-predicao-cardiaca/
 │   ├── Dockerfile                       # Imagem Docker do front-end com Nginx
 │   └── .dockerignore                    # Arquivos excluídos da imagem do front-end
 └── docs/
-    ├── guia-estudo-apresentacao.md       # Explicação do notebook e da aplicação
+    ├── guia-estudo-apresentacao.md      # Explicação do notebook e da aplicação
     ├── resultados-testes.md             # Registro dos testes e da refatoração
-    └── roteiro-video.md                 # Sugestão de roteiro de até três minutos
+    └── Machine-Learning-Canvas.md       # Resumo sobre o método visual criado por Louis Dorard
+    └── README.en.md                     # README traduzido em inglês mais resumido que o original
+    └── acs-d-m.md.                      # Nota de rodapé para arquitetura cliente-servidor desacoplada 
 ```
 
 Essa árvore descreve os arquivos presentes na cópia local. Os ambientes virtuais, caches e o histórico interno do Git não aparecem nela.
