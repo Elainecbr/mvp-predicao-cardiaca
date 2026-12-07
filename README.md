@@ -185,6 +185,7 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 [Índice](#Índice)
 
 ## Arquivos
+
 ### Os arquivos do projeto-mvp - conforme os requisitos - Para estudar cada etapa com mais detalhes:
 - O Arquivo para a carga e análise dos dados salvo aqui no Github: [heart.csv](heart.csv),
   a origem [Kaggle](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction).
