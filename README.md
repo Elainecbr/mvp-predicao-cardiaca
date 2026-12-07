@@ -4,21 +4,21 @@
 ##### [English version](docs/README.en.md)
 
 ## Índice 
-[Introdução](##Introdução)
+[Introdução](#Introdução)
 
-[Projeto](##Projeto)
+[Projeto](#Projeto)
 
-[Arquitetura-MVP](##Arquitetura-mvp)
+[Arquitetura-MVP](#Arquitetura-mvp)
 
-[Estrutura do projeto](##Estrutura)
+[Estrutura do projeto](#Estrutura)
 
-[ML - O que é aprendizado de máquina?](##ML)
+[ML - O que é aprendizado de máquina?](#ML)
 
-[Como o experimento foi realizado](##Experimento)
+[Como o experimento foi realizado](#Experimento)
 
-[Os arquivos do projeto-mvp - conforme os requisitos](##Arquivos)
+[Os arquivos do projeto-mvp - conforme os requisitos](#Arquivos)
 
-[Execução - Executar localmente sem Docker e com o Docker](##Execução)
+[Execução - Executar localmente sem Docker e com o Docker](#Execução)
 
 [Fluxo da aplicação e da API](#Fluxo)
 
