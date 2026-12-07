@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+line+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
 
 
 # MVP acadêmico: classificação de doença cardíaca com Machine Learning - ML 
