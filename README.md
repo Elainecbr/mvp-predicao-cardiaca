@@ -1,7 +1,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?pause=1500&width=680&lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
 
 
-![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&text=%20MVP+acadêmico:+classificação+com+Machine+Learning++ML%20&&width=680&height=200&fontSize=30&textBg=true)
+![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&text=%20MVP+acadêmico:+CardioCare-AI+com+Machine+Learning++ML%20&&width=680&height=200&fontSize=30&textBg=true)
+
 
 # MVP acadêmico: classificação de doença cardíaca com Machine Learning - ML 
 ## Pós-Graduação em Engenharia de Software — PUC-Rio Disciplina: Engenharia de Sistemas de Software Inteligentes
