@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?width=435&lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?width=680&lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=The+five+boxing+wizards+jump+quickly;How+vexingly+quick+daft+zebras+jump)](https://git.io/typing-svg)
