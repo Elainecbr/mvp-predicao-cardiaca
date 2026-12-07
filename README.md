@@ -14,9 +14,13 @@
 
 [ML - O que é aprendizado de máquina?](##ML)
 
-[## Como o experimento foi realizado](##Experimento)
+[Como o experimento foi realizado](##Experimento)
 
+[Os arquivos do projeto-mvp - conforme os requisitos](##Arquivos)
 
+[Execução - Executar localmente sem Docker e com o Docker](##Execução)
+
+[Fluxo da aplicação e da API](#Fluxo)
 
 ## Introdução
 
@@ -166,8 +170,8 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 
-
-## Os arquivos do projeto-mvp - conforme os requisitos - Para estudar cada etapa com mais detalhes:
+## Arquivos
+### Os arquivos do projeto-mvp - conforme os requisitos - Para estudar cada etapa com mais detalhes:
 - O Arquivo para a carga e análise dos dados salvo aqui no Github: [heart.csv](heart.csv),
   a origem [Kaggle](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction).
 - Este documento aqui no GitHub [README](README.md).
@@ -179,8 +183,9 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 - [X_test_cardiaco.csv](api/MachineLearning/data/X_test_cardiaco.csv) e [y_test_cardiaco.csv](api/MachineLearning/data/y_test_cardiaco.csv) — o golden dataset (20% de teste), usado pelos testes automatizados com PyTest para garantir que o modelo implantado atenda aos requisitos mínimos de desempenho.
 - Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0).
 
+## Executação
 
-## Executar localmente sem Docker
+## 1. Executar localmente sem Docker
 
 É necessário Python 3.11 a 3.13. Clone o repositório, entre na pasta do projeto e crie um ambiente virtual. No exemplo abaixo usamos Python 3.13 no macOS ou Linux, se usar outra versão compatível, substitua `python3.13, vá para o diretório onde gostaria de clonar o diretório (ou baixe o arquivo zip, assim não sera necessário clonar e essa linha do git clone é desnecessária, mas vale lembrar que "cd mvp-predicao-cardiaca" depende de onde o terminal foi aberto — e que a pasta extraída do ZIP pode ter outro nomepor exemplo "mvp-predicao-cardiaca-main"):
 
@@ -246,6 +251,7 @@ docker compose down
 
 A porta 5000 é usada pela API nas duas opções,  a porta 8000 serve o front-end local e a 8080 serve o front-end no Docker. As portas correspondentes precisam estar livres. Não execute simultaneamente as duas APIs na porta 5000. O servidor Flask usado aqui é destinado à demonstração local, não à produção.
 
+## Fluxo
 ## Fluxo da aplicação e da API
 
 O modelo já é carregado na inicialização da API. Uma requisição de predição **não treina novamente** o modelo:
