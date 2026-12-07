@@ -183,7 +183,7 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 - [X_test_cardiaco.csv](api/MachineLearning/data/X_test_cardiaco.csv) e [y_test_cardiaco.csv](api/MachineLearning/data/y_test_cardiaco.csv) — o golden dataset (20% de teste), usado pelos testes automatizados com PyTest para garantir que o modelo implantado atenda aos requisitos mínimos de desempenho.
 - Vídeo do MVP em: [Vídeo-Apresentação](https://youtu.be/gCa04O2Zgl0).
 
-## Executação
+## Execução
 
 ## 1. Executar localmente sem Docker
 
