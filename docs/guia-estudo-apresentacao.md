@@ -92,11 +92,10 @@ No nosso projeto, `modelo_cardiaco_pipeline.pkl` contém **um `StandardScaler` j
 3. **Testes:** [test_app.py](../api/test_app.py) testa validação, integração e desempenho. Os limites atuais de acurácia e recall são 0,80, escolhidos para verificação técnica do protótipo, não como critérios de segurança clínica. O PyTest precisa ser executado: ele não bloqueia uma implantação automaticamente sem integração apropriada.
 4. **Execução:** o [README](../README.md) apresenta instruções sem Docker e com Docker Compose, que inicia front-end e API em contêineres separados.
 
-## 5. Limitações e cuidados ao apresentar
+## 5. Limitações e cuidados 
 
-- A base é limitada e não demonstra desempenho em outras populações, regiões ou condições. Não inventar variáveis que a base não possui.
-- Não afirmar que os resultados garantem ausência de overfitting, conformidade com a LGPD ou prontidão para produção.
+- A base é limitada e não demonstra desempenho em outras populações, regiões ou condições. Não se pode inventar variáveis que a base não possui.
+- Não se pode afirmar que os resultados garantem ausência de overfitting, conformidade com a LGPD ou prontidão para produção.
 - O formulário não solicita nome e não persiste as entradas, mas dados de saúde são sensíveis e a minimização, por si só, não garante anonimização ou conformidade legal.
 - Arquivos `pickle` só devem ser carregados de fonte confiável. A versão do Scikit-Learn deve ser compatível com a usada ao salvar o modelo.
-- O notebook ainda contém expressões como “apoio à triagem” e algumas conclusões categóricas. Revise-as antes da entrega para refletir o caráter experimental aqui descrito.
-- Após publicar o código da aplicação, confira a execução independente no Colab, o funcionamento do link público do repositório e a duração do vídeo.
+
