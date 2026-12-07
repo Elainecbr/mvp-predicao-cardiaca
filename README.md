@@ -94,7 +94,7 @@ flowchart LR
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
 
-O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). O modelo foi serializado com scikit-learn 1.6.1, outras versões não são garantidamente compatíveis.
+O notebook atualizado está no diretório [api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb](api/MachineLearning/notebooks/Predicao_Doenca_Cardiaca_A.ipynb). Esse é o link do Colab -> [Google Colab](https://colab.research.google.com/drive/1mDXO10ZhG3y53Pxy_IkTbA_vl3N_huph) O modelo foi serializado com scikit-learn 1.6.1, outras versões não são garantidamente compatíveis.
 
 <img width="1010" height="454" alt="grafik" src="https://github.com/user-attachments/assets/2099b8c1-2206-4e8e-bd15-072e06aa70ec" />
 
