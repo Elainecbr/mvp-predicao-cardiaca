@@ -1,7 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?pause=1500&width=680&lines=MVP+Predição+de+Doença+Cardíaca+com+Machine+Learning;PUC-Rio+Engenharia+de+Sistemas+de+Software+Inteligentes)](https://git.io/typing-svg)
 
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=The+five+boxing+wizards+jump+quickly;How+vexingly+quick+daft+zebras+jump)](https://git.io/typing-svg)
+![reversal](https://capsule-render.vercel.app/api?type=rect&text=RECT&fontAlign=30&fontSize=30&desc=Use%20theme&descAlign=60&descAlignY=50&theme=radical)
 
 
 # MVP acadêmico: classificação de doença cardíaca com Machine Learning - ML 
