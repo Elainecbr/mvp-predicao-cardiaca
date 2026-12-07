@@ -1,3 +1,4 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
 # MVP acadêmico: classificação de doença cardíaca com Machine Learning - ML 
 ## Pós-Graduação em Engenharia de Software — PUC-Rio Disciplina: Engenharia de Sistemas de Software Inteligentes
 ### Aluna: Elaine das Chagas Bundscherer 
