@@ -12,9 +12,9 @@
 
 [Estrutura do projeto](##Estrutura)
 
-[ML]- O que é aprendizado de máquina?(##ML)
+[ML - O que é aprendizado de máquina?](##ML)
 
-
+[## Como o experimento foi realizado](##Experimento)
 
 
 
@@ -149,6 +149,7 @@ Por exemplo, lojas virtuais podem analisar compras anteriores e outros sinais de
 
 A tarefa é de **classificação**: a partir de 11 variáveis registradas na base, o modelo retorna uma das classes da coluna `HeartDisease`: `0`(Normal) ou `1` (Doença Cardíaca). A classe é uma saída do experimento, não um diagnóstico médico nem uma previsão comprovada de risco futuro.
 
+## Experimento
 ### Como o experimento foi realizado
 
 O notebook, inspirado nos materiais da disciplina _(Implementação de Modelos de Machine Learning - Professora Tatiana Escovedo)_, documenta cada etapa:
