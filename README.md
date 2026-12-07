@@ -5,8 +5,12 @@
 
 ## Índice 
 [Introdução](##Introdução)
-[O Projeto](##O Projeto)
+
+[Projeto](##Projeto)
+
 [Arquitetura-mvp](##Arquitetura-mvp)
+
+[Estrutura do projeto](##Estrutura do projeto)
 
 
 
@@ -22,7 +26,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 
 
-## O Projeto 
+## Projeto 
 
 ### Este quadro segue o [modelo oficial de Louis Dorard](docs/Machine-Learning-Canvas.md) apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
 
