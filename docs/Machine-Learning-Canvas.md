@@ -40,3 +40,5 @@ Fica na parte inferior do quadro e mede o sucesso do projeto tanto tecnicamente 
 ---
 
 Em resumo, o modelo de Louis Dorard garante que a equipe de tecnologia não fique perdida apenas programando, mantendo o foco em **quais dados são necessários**, **qual decisão será tomada** e **qual benefício real será gerado**.
+
+<img width="664" height="504" alt="image" src="https://github.com/user-attachments/assets/b29fe2c3-1c89-41d6-838b-efc8cb06f7a6" />
