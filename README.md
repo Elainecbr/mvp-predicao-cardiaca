@@ -3,6 +3,17 @@
 ### Aluna: Elaine das Chagas Bundscherer 
 ##### [English version](docs/README.en.md)
 
+## Índice 
+[Introdução](##Introdução)
+[O Projeto](##O Projeto)
+[Arquitetura-mvp](##Arquitetura-mvp)
+
+
+
+
+## Introdução
+
+
 Protótipo acadêmico para estudo, testes e experimentação com notebook de machine learning, API Flask e interface HTML/CSS/JavaScript separada. **Não é validado clinicamente e não deve ser usado para diagnóstico, decisões de saúde ou triagem real.** A classe predita não é uma estimativa de risco futuro.
 
 O conjunto de dados utilizado é limitado e não permite assegurar que os resultados se apliquem a outras populações ou regiões. Investigar diferenças demográficas e geográficas exigiria dados adequados e avaliações adicionais fora do escopo do MVP. Essas características não devem ser presumidas ou inventadas.
@@ -11,7 +22,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 
 
-# O Projeto 
+## O Projeto 
 
 ### Este quadro segue o [modelo oficial de Louis Dorard](docs/Machine-Learning-Canvas.md) apresentado nos slides da Aula 1 - Engenharia de Sistemas de Software Inteligentes - da PUC-Rio, adaptado para o sistema:
 
@@ -60,8 +71,7 @@ flowchart LR
     Negocio --> Dados --> IA --> Prod
 ```
 
-
- ## Arquitetura-mvp
+## Arquitetura-mvp
 
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
 
