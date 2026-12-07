@@ -8,9 +8,12 @@
 
 [Projeto](##Projeto)
 
-[Arquitetura-mvp](##Arquitetura-mvp)
+[Arquitetura-MVP](##Arquitetura-mvp)
 
-[Estrutura do projeto](##Estrutura do projeto)
+[Estrutura do projeto](##Estrutura)
+
+[ML]- O que é aprendizado de máquina?(##ML)
+
 
 
 
@@ -86,6 +89,7 @@ O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Ca
 
 
 
+## Estrutura
 ## Estrutura do projeto - front-end e a API
 
 O projeto adota uma **arquitetura cliente-servidor desacoplada** organizada em **monorepo**[<sup>1</sup>](docs/acs-d-m.md). A aplicação possui um front-end estático (HTML/CSS/JS) que se comunica via HTTP/JSON com uma API REST em Python/Flask. A API incorpora diretamente o pipeline de Machine Learning (.pkl), previamente treinado em ambiente offline (notebook), para realizar inferências em tempo real no endpoint POST /predict.
@@ -134,7 +138,8 @@ mvp-predicao-cardiaca/
 
 Essa árvore descreve os arquivos presentes na cópia local. Os ambientes virtuais, caches e o histórico interno do Git não aparecem nela.
 
-## O que é aprendizado de máquina?
+## ML
+### O que é aprendizado de máquina?
 
 Em vez de seguir regras programadas para cada situação, o aprendizado de máquina (ML) usa algoritmos para identificar padrões em dados e, com base neles, fazer previsões ou recomendações. À medida que recebe novos dados, o modelo pode ser atualizado ou treinado novamente para melhorar suas estimativas — embora isso não aconteça automaticamente em todos os sistemas.
 
