@@ -22,8 +22,9 @@
 
 [Fluxo da aplicação e da API](#Fluxo)
 
-## Introdução
+[Front-End](#Front-End)
 
+## Introdução
 
 Protótipo acadêmico para estudo, testes e experimentação com notebook de machine learning, API Flask e interface HTML/CSS/JavaScript separada. **Não é validado clinicamente e não deve ser usado para diagnóstico, decisões de saúde ou triagem real.** A classe predita não é uma estimativa de risco futuro.
 
@@ -31,7 +32,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 
 "_O ML é um subconjunto da ciência da computação, ciência de dados e inteligência artificial (IA) que permite que os sistemas aprendam e melhorem com os dados sem intervenções adicionais de programação_.", [Cinco tipos de aprendizado de máquina para conhecer](https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
 
-
+[Índice](#Índice)
 
 ## Projeto 
 
@@ -50,8 +51,7 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 8. Decisões e ação: O usuário recebe na tela a classificação experimental produzida pelo modelo.
 9. Testes e monitoramento: O arquivo `api/test_app.py` contém testes automatizados para a API e para o modelo. Quando executados manualmente
 com Pytest, eles verificam, entre outros aspectos, se a acurácia e o recall atingem os limites definidos. Não há monitoramento contínuo implementado neste MVP.
-
-2. Diagrama Visual do Fluxo do Canvas (Mermaid)
+10. Diagrama Visual do Fluxo do Canvas (Mermaid)
 
 
 ```mermaid
@@ -82,6 +82,8 @@ flowchart LR
     Negocio --> Dados --> IA --> Prod
 ```
 
+[Índice](#Índice)
+
 ## Arquitetura-mvp
 
 <img width="546" height="565" alt="grafik" src="https://github.com/user-attachments/assets/69756814-38fc-4eca-9fe5-bdd2702a6ffb" />
@@ -91,6 +93,7 @@ O notebook atualizado está em [api/MachineLearning/notebooks/Predicao_Doenca_Ca
 
 <img width="1010" height="454" alt="grafik" src="https://github.com/user-attachments/assets/2099b8c1-2206-4e8e-bd15-072e06aa70ec" />
 
+[Índice](#Índice)
 
 
 ## Estrutura
@@ -142,6 +145,8 @@ mvp-predicao-cardiaca/
 
 Essa árvore descreve os arquivos presentes na cópia local. Os ambientes virtuais, caches e o histórico interno do Git não aparecem nela.
 
+[Índice](#Índice)
+
 ## ML
 ### O que é aprendizado de máquina?
 
@@ -152,6 +157,7 @@ Por exemplo, lojas virtuais podem analisar compras anteriores e outros sinais de
 **Aprendizado de máquina** (*machine learning*, ou ML) é  também uma área da computação em que algoritmos aprendem padrões a partir de dados, em vez de depender apenas de regras escritas manualmente. Neste projeto usamos **aprendizado supervisionado**: durante o treinamento, o algoritmo recebe exemplos com atributos de entrada (`X`) e uma classe conhecida (`y`).
 
 A tarefa é de **classificação**: a partir de 11 variáveis registradas na base, o modelo retorna uma das classes da coluna `HeartDisease`: `0`(Normal) ou `1` (Doença Cardíaca). A classe é uma saída do experimento, não um diagnóstico médico nem uma previsão comprovada de risco futuro.
+
 
 ## Experimento
 ### Como o experimento foi realizado
@@ -169,6 +175,8 @@ O pipeline escolhido nos arquivos atuais contém um **`StandardScaler` e um KNN*
 No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **91,18% de recall para a classe positiva** na partição de teste. Dos 102 casos positivos dessa amostra, 93 foram identificados e 9 não foram. Esses números descrevem apenas este experimento: não demonstram validade clínica, ausência de overfitting ou desempenho equivalente em outras populações. O conjunto contém valores zero em colesterol e pressão que merecem investigação, não se presume aqui como eles surgiram.
 
 <img width="1317" height="850" alt="grafik" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
+
+[Índice](#Índice)
 
 ## Arquivos
 ### Os arquivos do projeto-mvp - conforme os requisitos - Para estudar cada etapa com mais detalhes:
@@ -251,6 +259,8 @@ docker compose down
 
 A porta 5000 é usada pela API nas duas opções,  a porta 8000 serve o front-end local e a 8080 serve o front-end no Docker. As portas correspondentes precisam estar livres. Não execute simultaneamente as duas APIs na porta 5000. O servidor Flask usado aqui é destinado à demonstração local, não à produção.
 
+[Índice](#Índice)
+
 ## Fluxo
 ## Fluxo da aplicação e da API
 
@@ -300,7 +310,9 @@ flowchart LR
 ```
 A opção **Preencher exemplo fictício** preenche os 11 campos para demonstrar a aplicação sem usar dados pessoais,  ela não modifica o dataset nem treina o modelo. Os limites exibidos junto aos campos são validações técnicas do protótipo, não valores clínicos de referência.
 
-# Front-End
+[Índice](#Índice)
+
+## Front-End
 
 <img width="518" height="806" alt="grafik" src="https://github.com/user-attachments/assets/cd78c40e-99d9-4265-8343-b7e008476345" />
 
@@ -318,4 +330,4 @@ Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kagg
   ARQUITETURA DE SISTEMAS DE SOFTWARE INTELIGENTES - MARCOS KALINOWSKI, TATIANA ESCOVEDO HUGO VILLAMIZAR E HÉLIO LOPES
   - VScode, codex e Github-Copilot  foram usados para o desenvolvimento e pesquisa.
 
-
+[Índice](#Índice)
