@@ -48,8 +48,10 @@ O conjunto de dados utilizado é limitado e não permite assegurar que os result
 1. Proposta de Valor: Proposta de Fornecer um Protótipo como ferramenta web rápida, acessível e que poderia servir como ferramenta preventiva de apoio à triagem clínica para identificar pacientes com alto risco de doença cardíaca, auxiliando no encaminhamento médico precoce.(O Protótipo Não é validado clinicamente e não deve ser usado para diagnóstico, decisões de saúde ou triagem real)
 2. Fonte de Dados: Base pública validada Heart Failure Prediction Dataset (UCI / Kaggle), contendo 918 registros históricos de pacientes e 11 indicadores clínicos reais, hospedada via URL pública no GitHub.
 3. Tarefa de ML	Aprendizado Supervisionado, Classificação Binária:
-    • Entrada (X): 11 atributos clínicos do paciente.
-    • Saída (Y): Classe 0 (Baixo Risco / Normal) ou Classe 1 (Alto Risco / Alerta).
+ 
+            • Entrada (X): 11 atributos clínicos do paciente.
+            • Saída (Y): Classe 0 (Baixo Risco / Normal) ou Classe 1 (Alto Risco / Alerta).
+   
 4. Atributos (Features): Age (Idade), Sex (Sexo), ChestPainType (Dor no Peito), RestingBP (Pressão Arterial em Repouso), Cholesterol (Colesterol), FastingBS (Glicemia em Jejum), RestingECG (ECG), MaxHR (Freq. Cardíaca Máx.), ExerciseAngina (Angina), Oldpeak e ST_Slope.
 5. Criação de Modelos: Treinamento off-line no Google Colab (Scikit-Learn) comparando KNN, Árvore de Decisão (CART), Naive Bayes, SVM e Random Forest com StandardScaler, MinMaxScaler e otimização via GridSearchCV.
 6. Avaliação Off-line: Validação cruzada estratificada (10-fold StratifiedKFold) nos 80% de treino e teste final nos 20% reservados (Holdout). Critério de aprovação automatizado via Pytest exigindo acurácia ≥ 80%.
