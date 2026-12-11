@@ -185,7 +185,7 @@ O pipeline escolhido nos arquivos atuais contém um **`StandardScaler` e um KNN*
 No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **91,18% de recall para a classe positiva** na partição de teste. Dos 102 casos positivos dessa amostra, 93 foram identificados e 9 não foram. Esses números descrevem apenas este experimento: não demonstram validade clínica, ausência de overfitting ou desempenho equivalente em outras populações. O conjunto contém valores zero em colesterol e pressão que merecem investigação, não se presume aqui como eles surgiram.
 
 <img width="1317" height="850" alt="Execução local do programa no terminal com gráficos gerados" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
-<em>Essa imagem mostra eu testando o programa no terminal fora do Colab, o colab usa display para gerar visualizações ricas. Ele é uma função do ambiente, ao invés de print .</em>
+<em>Essa imagem mostra eu testando o programa no terminal fora do Colab, o colab usa display **para gerar visualizações ricas**. Ele é uma função do ambiente, ao invés de print .</em>
 
 
 [Índice](#Índice)
