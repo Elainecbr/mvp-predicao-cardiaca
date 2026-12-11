@@ -186,6 +186,8 @@ No resultado atual, o modelo obteve aproximadamente **88,04% de acurácia** e **
 
 <img width="1317" height="850" alt="Execução local do programa no terminal com gráficos gerados" src="https://github.com/user-attachments/assets/829a2571-62e2-4afa-b063-2b2c762efccb" />
 <em>Essa imagem mostra eu testando o programa fora do Colab.</em>
+
+
 [Índice](#Índice)
 
 ## Arquivos
