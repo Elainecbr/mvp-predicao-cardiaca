@@ -30,6 +30,8 @@
 
 [Front-End](#Front-End)
 
+------
+
 ## Introdução
 
 Protótipo acadêmico para estudo, testes e experimentação com notebook de machine learning, API Flask e interface HTML/CSS/JavaScript separada. **Não é validado clinicamente e não deve ser usado para diagnóstico, decisões de saúde ou triagem real.** A classe predita não é uma estimativa de risco futuro.
