@@ -345,7 +345,7 @@ graph TD
  A[Visitar o GitDiagram] --> B[Ir para o vídeo gerado]
     
     %% Sintaxe: click ID_DO_NO "URL" "Texto ao passar o mouse"
-    click A "[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/elainecbr/mvp-predicao-cardiaca?utm_source=readme&utm_medium=badge)" "Abrir GitDiagram"
+    click A "https://gitdiagram.com/elainecbr/mvp-predicao-cardiaca" "Abrir GitDiagram"
     click B "https://gitdiagram.com/elainecbr/mvp-predicao-cardiaca/video" "Ir para o vídeo do  GitDiagram" _blank
 ```
 
