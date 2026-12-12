@@ -338,7 +338,7 @@ Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kagg
 ----
 ## Feramentas do GitHub, para visualizar o projeto
 
-**O GitDiagram** é uma ferramenta gratuita e de código aberto que usa IA para transformar qualquer repositório do GitHub, quando já se tem um projeto pronto no GitHub, em um diagrama interativo de arquitetura. O site ajuda a visualizar, documentar e compartilhar a estrutura do sistema em segundos,  diagrama é clicável, interativo e possibilita navegar pelo projeto. O Vídeo resumo com IA. A ferramenta permite também criar um vídeo curto de cerca de um minuto com narração e legendas explicando o que o  projeto faz e como as peças principais se conectam. Abaixo o GitDiagram exportado como Mermaid, e os links da ferramenta GitDiagram.
+**O GitDiagram** é uma ferramenta gratuita e de código aberto que usa IA para transformar qualquer repositório do GitHub, quando já se tem um projeto pronto no GitHub, em um diagrama interativo de arquitetura. O site ajuda a visualizar, documentar e compartilhar a estrutura do sistema em segundos, na página da ferramenta o diagrama é clicável, interativo e possibilita navegar pelo projeto. O Vídeo resumo com IA. A ferramenta permite também criar um vídeo curto de cerca de um minuto com narração e legendas explicando o que o  projeto faz e como as peças principais se conectam. Abaixo o GitDiagram exportado como Mermaid, e os links da ferramenta GitDiagram.
 
 ```mermaid
 graph TD
