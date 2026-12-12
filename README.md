@@ -335,7 +335,10 @@ Os testes de desempenho usam a partição de teste salva no projeto,  os limiare
 
 Fonte do conjunto de dados: [Heart Failure Prediction Dataset, fedesoriano (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)., [heart.csv](heart.csv) é a cópia utilizada pelo projeto. A interface é uma primeira implementação inspirada no meu mockup,  a imagem de fundo foi gerada por IA.
 
-O GitDiagram é uma ferramenta gratuita e de código aberto que usa IA para transformar qualquer repositório do GitHub, quando já se tem um projeto pronto no GitHub, em um diagrama interativo de arquitetura. O site ajuda a visualizar, documentar e compartilhar a estrutura do sistema em segundos,  diagrama é clicável, interativo e possibilita navegar pelo projeto. O Vídeo resumo com IA. A ferramenta permite também criar um vídeo curto de cerca de um minuto com narração e legendas explicando o que o  projeto faz e como as peças principais se conectam. Abaixo o GitDiagram exportado como Mermaid, e os links da ferramenta GitDiagram.
+----
+## Feramentas do GitHub, para visualizar o projeto
+
+**O GitDiagram** é uma ferramenta gratuita e de código aberto que usa IA para transformar qualquer repositório do GitHub, quando já se tem um projeto pronto no GitHub, em um diagrama interativo de arquitetura. O site ajuda a visualizar, documentar e compartilhar a estrutura do sistema em segundos,  diagrama é clicável, interativo e possibilita navegar pelo projeto. O Vídeo resumo com IA. A ferramenta permite também criar um vídeo curto de cerca de um minuto com narração e legendas explicando o que o  projeto faz e como as peças principais se conectam. Abaixo o GitDiagram exportado como Mermaid, e os links da ferramenta GitDiagram.
 
 ```mermaid
 graph TD
@@ -408,7 +411,9 @@ class node_flask_app,node_validation,node_prediction_loader toneAmber
 class node_model_pipeline,node_training_notebook,node_heart_dataset,node_golden_dataset toneMint
 ```
 
-#### Algumas fontes de informação usadas:
+------
+
+### Algumas fontes de informação usadas:
 - [O que é treinamento de modelo?](https://www.ibm.com/br-pt/think/topics/model-training)
 - [Cinco tipos de aprendizado de máquina para conhecer](https://www.ibm.com/br-pt/think/topics/machine-learning-types#1694164798)
 - grokking - Deep Learning - Andrew W. Trask - 2019 Ed. Manning Publications Co.
